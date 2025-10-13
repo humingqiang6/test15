@@ -1,1 +1,70 @@
-Nothing should be ignored in this case, as the only added file is a source code file (.go) without any build artifacts, dependencies, or temporary files in the changes.
+```
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# Temp files
+*.tmp
+*.temp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Testing
+.nyc_output/
+coverage/
+htmlcov/
+.coverage
+
+# Package managers
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDE
+.vs/
+*.swp
+*.swo
+
+# Browsers
+hs_err_pid*
+```
