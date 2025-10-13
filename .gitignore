@@ -1,3 +1,1 @@
-Nothing should be ignored in this case, as the only added file is a Vue component (login-form-42.vue), which is a source code file that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
-
-(empty output)
+Nothing should be ignored in this case, as the only change is adding a Solidity source file (.sol) which is source code and should be tracked in version control.
