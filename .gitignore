@@ -1,16 +1,1 @@
-```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
-
-# Temp files
-*.tmp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-```
+(empty)
