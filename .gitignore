@@ -1,18 +1,23 @@
 ```
-# SQL query files (build artifacts)
-sql_files/*.sql
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
 node_modules/
-.venv/
 venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
@@ -20,20 +25,43 @@ target/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# System files
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# Dart/Flutter (since we have Dart files)
+.dart_tool/
+.packages
+.pub/
+build/
+*.g.dart
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS generated
 .DS_Store
 Thumbs.db
 
-# Common compressed files
+# Compressed files
 *.zip
 *.gz
 *.tar
