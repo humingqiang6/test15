@@ -1,37 +1,56 @@
 ```
-# Docker-related
-Dockerfile*
+# Process and system files
+*processes.txt
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# PowerShell files
+*.ps1
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Dependencies (if any detected)
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+# Editors
+.vscode/
+.idea/
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Compressed files
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.nox/
+*.so
+
+# Build results
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Compression files
 *.zip
 *.gz
 *.tar
@@ -50,23 +69,4 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.class
 ```
