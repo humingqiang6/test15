@@ -1,28 +1,21 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Build directories
-dist/
-build/
 target/
-*.class
+lib/
+project/target/
+*.jar
 
 # Logs and temp files
 *.log
@@ -38,20 +31,36 @@ target/
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compression
+# Scala specific
+*.tasty
+*.scala.dep
+*.scala.i
+*.jnilib
+*.dylib
+*.so
+*.dll
+*.obj
+*.lib
+*.exp
+*.ilk
+*.pdb
+*.class
+*.jar
+*.war
+*.ear
 *.zip
-*.gz
 *.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
 *.tgz
-*.bz2
-*.xz
+*.tbz2
+*.txz
 *.7z
 *.rar
+*.gz
+*.bz2
+*.xz
 *.zst
 *.lz4
 *.lzh
@@ -62,8 +71,4 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
