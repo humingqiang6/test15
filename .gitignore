@@ -1,39 +1,27 @@
 ```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+
 # Dependencies
-node_modules/
-
-# Build artifacts
+.cabal-sandbox/
 dist/
-build/
-target/
+dist-newstyle/
+.stack-work/
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 
-# IDE
+# Editors
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Package lock files
-package-lock.json
-yarn.lock
-
-# OS
+# System files
 .DS_Store
 Thumbs.db
 ```
