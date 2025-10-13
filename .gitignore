@@ -1,44 +1,22 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.unity3d
+*.log
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+Packages/
+ProjectSettings/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Temp files
+[Tt]emp/
+[Tt]emp*/**/*
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Backup files
-*~
-*.bak
-*.swp
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Unity specific
+Library/
+obj/
+UserSettings/
+Build/
 ```
