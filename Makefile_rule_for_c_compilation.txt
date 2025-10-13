@@ -1,0 +1,11 @@
+# Пример правила для компиляции программы на C с именем my_program.c
+CC = gcc
+CFLAGS = -Wall -g
+
+my_program: my_program.c
+	$(CC) $(CFLAGS) -o my_program my_program.c
+
+clean:
+	rm -f my_program
+
+.PHONY: clean
