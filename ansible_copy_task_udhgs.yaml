@@ -1,0 +1,10 @@
+---
+# Задача Ansible для копирования файла
+- name: Copy a file to a target location
+  hosts: localhost
+  tasks:
+    - name: Copy file
+      copy:
+        src: /path/to/source/file.txt
+        dest: /path/to/destination/file.txt
+        mode: '0644'
