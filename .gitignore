@@ -1,29 +1,46 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
 *.out
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
 
 # Dependencies
-.Packages/
-.build/
-DerivedData/
+target/
+.libs/
+.coursier/
+metals.sbt/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.
+*.swo
 
 # Editors
 .vscode/
 .idea/
+*.iml
+*.iws
+*.ipr
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Scala specific
+*.tasty
+*.scala_dependencies
+.bsp/
 ```
