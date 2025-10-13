@@ -1,5 +1,10 @@
-(index.html is a source file, so no .gitignore content needed)
+```
+# R plots and graphics output
+Rplots.pdf
+*.png
 
-```html
-
+# R build artifacts
+*.RData
+*.Rhistory
+.Rproj.user/
 ```
