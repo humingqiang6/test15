@@ -6,8 +6,7 @@
 
 # Dependencies
 .Packages/
-*.swiftpm/
-build/
+.build/
 DerivedData/
 
 # Logs and temp files
@@ -15,11 +14,15 @@ DerivedData/
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
 # System files
 .DS_Store
-Thumbs.db
 ```
