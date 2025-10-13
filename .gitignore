@@ -1,36 +1,39 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.auxlock
 
-# Temp files
+# Temporary files
 *.tmp
-*.temp
-*~
+*.swp
 
-# System files
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Package lock files
+package-lock.json
+yarn.lock
+
+# OS
 .DS_Store
 Thumbs.db
-
-# Backup files
-*.bak
-*.backup
-*~
-\#*\#
 ```
