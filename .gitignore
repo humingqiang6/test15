@@ -1,31 +1,27 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.ez
-*.plt
-*.dump
+*.pyc
+__pycache__/
 
 # Dependencies
-deps/
-_build/
-ebin/
+vendor/
+composer.lock
 
 # Environment
 .env
 .env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Coverage
-cover/
-.coverage
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
 ```
