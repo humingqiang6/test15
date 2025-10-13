@@ -1,0 +1,7 @@
+# Generate a random filename
+$randomFileName = "processes_" + (Get-Random -Maximum 10000) + ".txt"
+
+# Get the list of processes and export to the randomly named file
+Get-Process | Out-File -FilePath $randomFileName
+
+Write-Output "Process list saved to $randomFileName"
