@@ -1,1 +1,23 @@
-(connect_to_postgres.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Julia-specific compiled files and artifacts
+*.ji
+*.so
+*.cache
+
+# Julia installation directory
+julia-*/
+
+# Compressed Julia distribution
+*.tar.gz
+
+# Temporary Julia files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+```
