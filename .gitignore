@@ -1,1 +1,47 @@
-Nothing to output - the change list contains only a source code file (.py) with no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Puppet-related ignores
+*.pp.bak
+*.rb.bak
+.r10k-*
+.r10k/
+
+# General ignores
+*.log
+*.tmp
+*.swp
+*~
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+target/
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.gradle/
+```
