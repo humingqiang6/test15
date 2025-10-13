@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added file `greeting_widget_12345.dart` appears to be a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.fsproj.binlog
+*.fsi
+*.fsx
+*.fsscript
+
+# Dependencies
+.paket/
+packages/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
