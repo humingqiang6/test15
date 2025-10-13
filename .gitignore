@@ -1,9 +1,10 @@
 ```
-# Configuration and deployment files
-*.yaml
-*.yml
+# SQL query files that might be generated
+*.sql
 
-# Kubernetes/Deployment artifacts
-*.yaml
-*.yml
+# Temp files
+*.tmp
+
+# Logs
+*.log
 ```
