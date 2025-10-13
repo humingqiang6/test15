@@ -1,4 +1,31 @@
 ```
-# No build artifacts, dependencies, or temporary files detected in changes
-# Only source/config files present - no ignores needed
+# Compiled and build artifacts
+*.beam
+*.ez
+*.plt
+*.dump
+
+# Dependencies
+deps/
+_build/
+ebin/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Coverage
+cover/
+.coverage
 ```
