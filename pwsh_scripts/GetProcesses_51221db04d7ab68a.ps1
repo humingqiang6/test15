@@ -1,0 +1,1 @@
+Get-Process | Export-Csv -Path "/workspace/pwsh_scripts/ProcessesOutput_$(Get-Random).csv" -NoTypeInformation
