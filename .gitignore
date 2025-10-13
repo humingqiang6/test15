@@ -4,11 +4,10 @@
 __pycache__/
 *.o
 *.obj
-*.exe
 *.dll
 *.so
-*.a
-*.out
+*.exe
+*.class
 
 # Dependencies
 node_modules/
@@ -22,20 +21,34 @@ venv/
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
 
 # Compressed files
 *.zip
