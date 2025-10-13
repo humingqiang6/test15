@@ -1,1 +1,28 @@
-Nothing should be ignored since the added file 'RandomDataController.cs' is a source code file and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Kubernetes/OpenShift deployment files
+*.yaml
+*.yml
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+```
