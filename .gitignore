@@ -1,5 +1,35 @@
 ```
-# Logs and temp files
+# Compiled files
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
+
+# Build artifacts
+_build/
+_dbuild/
+*.native
+*.byte
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
-server.log
+
+# Coverage
+_coverage/
+htmlcov/
+.coverage
 ```
