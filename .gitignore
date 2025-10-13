@@ -1,1 +1,27 @@
-Nothing should be ignored based on the provided file changes. The added file `user_mutation.graphql` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.beam
+*.ez
+_ebuild/
+_build/
+
+# Dependencies
+deps/
+.hex/
+.rebar3/
+
+# Logs and temp files
+*.log
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+```
