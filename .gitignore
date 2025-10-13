@@ -1,9 +1,5 @@
-```
-# Configuration and deployment files
-*.yaml
-*.yml
+(person_class.rb is a source code file, so no ignores needed)
 
-# Kubernetes/Deployment artifacts
-*.yaml
-*.yml
+```ruby
+
 ```
