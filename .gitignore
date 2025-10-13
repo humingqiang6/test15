@@ -1,51 +1,27 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+*.js.map
+*.js.gz
+*.js.br
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+*.temp
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Django specific
-*.mo
-*.pot
-db.sqlite3
-db.sqlite3-journal
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Testing
-.pytest_cache/
-.mypy_cache/
+# Dependencies
+node_modules/
 ```
