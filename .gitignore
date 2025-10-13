@@ -4,41 +4,55 @@
 __pycache__/
 *.o
 *.obj
-dist/
-build/
-*.js.map
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
 *.pyc
 __pycache__/
 *.pyo
 *.pyd
 .Python
 *.so
+*.egg-info/
+.eggs/
 
 # Compressed files
 *.zip
@@ -63,4 +77,12 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# MyPy
+.mypy_cache/
+.pytest_cache/
+
+# TypeScript/JavaScript
+*.js.map
+*.tsbuildinfo
 ```
