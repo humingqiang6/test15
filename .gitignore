@@ -1,34 +1,14 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.class
-*.pyc
-__pycache__/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
+# VBA specific ignores
+*.vba.bak
+*.vba~
 *.tmp
+
+# Editor/IDE files
 *.swp
+*.swo
+*.tmp
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Build directories
-dist/
-build/
-target/
+# Logs
+*.log
 ```
