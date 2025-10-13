@@ -1,4 +1,31 @@
-```
-# Workflow files
-test_workflow_*.yml
+```gitignore
+# Compiled and build artifacts
+*.zig.cache/
+zig-cache/
+zig-out/
+
+# Dependencies
+.zig/
+zig-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
 ```
