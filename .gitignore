@@ -2,17 +2,13 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.smod
-*.a
-*.so
-*.dylib
-*.dll
+*.hi
 
 # Dependencies
-build/
+.cabal-sandbox/
 dist/
-*.egg-info/
+dist-newstyle/
+.stack-work/
 
 # Logs and temp files
 *.log
