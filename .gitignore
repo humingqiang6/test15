@@ -1,5 +1,1 @@
-```
-# Logs and temp files
-*.log
-server.log
-```
+Nothing should be ignored in this case, as the added file 'person_7f3b1a.rb' is a source code file (.rb extension) and there are no build artifacts, dependencies, or temporary files in the changes.
