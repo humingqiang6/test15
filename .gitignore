@@ -45,8 +45,12 @@ target/
 .gradle/
 
 # Python specific
-.mypy_cache/
-.pytest_cache/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
 
 # Compressed files
 *.zip
@@ -71,4 +75,44 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Dart/Flutter specific
+.dart_tool/
+.packages
+*.dill
+*.summary
+build/
+*.g.dart
+*.freezed.dart
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pytest
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*~
+\#*\#
+*.bak
+*.swp
+*.swo
+
+# Environment specific
+.env*
+!.env.example
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
