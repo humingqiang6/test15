@@ -1,113 +1,52 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 .env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.gitattributes
-.next
-.venv.bak
-.venv/
-.ENV
-env.bak
-venv.bak
-ENV/
-env/
-ENV
-env.bak/
-venv.bak/
-.ENV/
-.venv.bak/
-.ENV.bak
-.venv.backup
-.ENV.backup
-env.backup
-venv.backup
-.venv.backup/
-.ENV.backup/
-env.backup/
-venv.backup/
-.venv.backup
-.ENV.backup
-env.backup
-venv.backup
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnp/
-.pnp.js
-.next/
-.nuxt/
-.vuepress/dist
-.static
-.nuxt
-.vuepress
-.astro
-.svelte-kit
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# Build outputs
+# Build directories
 dist/
 build/
 target/
-out/
-_output/
-public/
-coverage/
-htmlcov/
-.nyc_output/
-coverage-final.json
-lib-cov
-*.gcov
-*.lcov
+.gradle/
+
+# Logs and temp files
 *.log
 *.tmp
-*.temp
-*.bak
-*.backup
 *.swp
 *.swo
-*~
+
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
@@ -132,128 +71,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.AppleDouble
-.LSOverride
-._*
-.Spotlight-V100
-.Trashes
-.VolumeIcon.icns
-.com.apple.timemachine.donotpresent
-.com.apple.timemachine.supported
-.Preview Thumbnails
-*.DS_Store
-.DS_Store?
-.DS_Store
-._.DS_Store
-.__MACOSX
-*.swp
-*~
-.swp
-*~
-*.
-*.tmp
-*.temp
-*.log
-*.bak
-*.backup
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.gh
-.gh/
-.gh-pages
-.gh-pages/
-.gh-pages/**
-.gh/**
-.gh-pages/*
-.gh/*
-.gh-pages/**/*
-.gh/**/*
-.gh-pages/.*
-.gh/.*
-.gh-pages/.**
-.gh/.**
-.gh-pages/.*/
-.gh/.*/
-.gh-pages/.**/
-.gh/.**/
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# PyTest
-.pytest_cache/
-
-# Jupyter
-.ipynb_checkpoints
-
-# Gradle
-.gradle/
-build/
-
-# Maven
-target/
-
-# Go
-*.o
-*.a
-*.so
-*.exe
-*.dll
-*.dylib
-*.test
-*.prof
-
-# C/C++
-*.o
-*.a
-*.so
-*.obj
-*.out
-*.dll
-*.dylib
-*.exe
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-*.tmp
-*.temp
-*.log
-*.bak
-*.backup
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.gh
-.gh/
-.gh-pages
-.gh-pages/
-.gh-pages/**
-.gh/**
-.gh-pages/*.
-.gh/*.
-.gh-pages/**/*.
-.gh/**/*.
-.gh-pages/.*/.
-.gh/.*/.
-.gh-pages/.**/.*/.
-.gh/.**/.*/.
 ```
