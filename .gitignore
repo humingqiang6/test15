@@ -1,12 +1,15 @@
-```gitignore
+```
 # Compiled and build artifacts
-*.zig.cache/
-zig-cache/
-zig-out/
+*.js.map
+*.min.js
+*.bundle.js
 
 # Dependencies
-.zig/
-zig-*/
+node_modules/
+
+# Editors
+.vscode/
+.idea/
 
 # Logs and temp files
 *.log
@@ -16,16 +19,19 @@ zig-*/
 # Environment
 .env
 .env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+.env.*
 
 # Coverage and testing
-.coverage
 coverage/
 htmlcov/
+*.coverage
 .pytest_cache/
 .mypy_cache/
+
+# Distribution artifacts
+dist/
+build/
+target/
+.DS_Store
+Thumbs.db
 ```
