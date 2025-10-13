@@ -1,5 +1,4 @@
-(book_info.xml is a source/config file, not a build artifact or temp file, so no ignores needed)
-
-```gitignore
-
+```
+# CI/CD
+.gitlab-ci.yml
 ```
