@@ -1,34 +1,5 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+(crystal_queue_5f3b1a.py is a source file, so no ignores needed)
 
-# Virtual environments
-venv/
-.venv/
-.env
-*.env
+```python
 
-# Logs
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
 ```
