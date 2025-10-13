@@ -1,74 +1,18 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-
-# Dependencies
-target/
-lib/
-project/target/
-*.jar
+# Dependency directories
+zig-*/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Scala specific
-*.tasty
-*.scala.dep
-*.scala.i
-*.jnilib
-*.dylib
-*.so
-*.dll
-*.obj
-*.lib
-*.exp
-*.ilk
-*.pdb
-*.class
-*.jar
-*.war
-*.ear
-*.zip
-*.tar
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tgz
-*.tbz2
-*.txz
-*.7z
-*.rar
-*.gz
-*.bz2
-*.xz
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
+# Environment
+.env
+.env.local
+*.env.*
 ```
+zig.tar.xz
