@@ -1,79 +1,46 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Build artifacts and generated files
+*.json
+*.js
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment and temporary files
 .env
 .env.local
-*.env.*
+*.tmp
+*.log
 
-# Editors
+# Dependencies and build directories
+node_modules/
+dist/
+build/
+target/
+.venv/
+venv/
+
+# Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Build directories
-build/
-dist/
-target/
-*.class
-
-# Package managers
-node_modules/
-.npm/
-.yarn/
-.pnpm-store/
-
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-.venv/
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
-htmlcov/
-
-# Julia
-julia-*/
-.JuliaFormatter.toml
-
-# Zig
-zig*/
-
-# Gradle
-.gradle/
-build/
-
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
