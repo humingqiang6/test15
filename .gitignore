@@ -1,30 +1,15 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
+# Backup and temp files
+*.bak
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Log files
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Go specific
-*.exe
-*.dll
-*.so
-*.a
-*.dylib
 ```
