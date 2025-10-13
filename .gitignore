@@ -1,1 +1,15 @@
-(fsxtfv67g4.py and selenium_test.py are source code files, so no ignores needed)
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
