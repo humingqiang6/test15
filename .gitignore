@@ -1,33 +1,12 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tf.json
+*.lock.hcl
 
-# Dependencies
-lib/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Distribution artifacts
-dist/
-build/
+# Variables file (if auto-generated)
+variable.tf
 ```
