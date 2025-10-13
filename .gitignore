@@ -1,25 +1,4 @@
 ```
-# PHP-specific ignores
-*.php~
-*.php.bak
-*.log
-*.tmp
-
-# Dependencies
-vendor/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# No build artifacts, dependencies, or temporary files detected in changes
+# Only source/config files present - no ignores needed
 ```
