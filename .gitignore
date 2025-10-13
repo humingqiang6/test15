@@ -1,59 +1,43 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# Environment and local config
-.env
-.env.local
-*.env.*
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors and IDEs
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage and testing
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
-*.coverage
 
-# Python
-__pycache__/
+# Python specific
 *.pyc
 *.pyo
 *.pyd
 .Python
 *.so
 
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV
-
-# Build and distribution
-dist/
-build/
-*.egg
-*.egg-info/
-*.whl
+# Compressed files
 *.zip
-*.tar.gz
-*.tar.bz2
-
-# Compression files
 *.gz
 *.tar
 *.tgz
@@ -71,4 +55,23 @@ build/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
 ```
