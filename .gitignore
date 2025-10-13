@@ -23,6 +23,7 @@ venv/
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
@@ -32,16 +33,16 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
 # Build directories
 dist/
 build/
 target/
 .gradle/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Python specific
 *.pyc
@@ -50,14 +51,6 @@ __pycache__/
 *.pyd
 .Python
 *.so
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pytest
-.pytest_cache/
 
 # Compressed files
 *.zip
