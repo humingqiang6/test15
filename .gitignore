@@ -1,19 +1,51 @@
 ```
-#Temp files
-*.tmp
-*.temp
-*.ps1
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-#Logs
+# Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+build/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-#Editor/IDE files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-#System files
-.DS_Store
-Thumbs.db
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Django specific
+*.mo
+*.pot
+db.sqlite3
+db.sqlite3-journal
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Testing
+.pytest_cache/
+.mypy_cache/
 ```
