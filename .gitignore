@@ -1,1 +1,5 @@
-Nothing should be ignored since only a Perl source file (.pl) was added, which is a source code file.
+(check_memory.sh is a shell script file, which is source code, so no .gitignore rules needed)
+
+```bash
+
+```
