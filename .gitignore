@@ -1,1 +1,12 @@
-(project_readme_9847.md)
+```
+# Elixir specific ignores
+*.beam
+*.ez
+ebin/
+_build/
+deps/
+cover/
+.erlang.cookie
+.rebar3/
+.rebar/
+```
