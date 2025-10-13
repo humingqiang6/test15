@@ -1,27 +1,65 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
+# Julia installation directory
+julia-*/
 
-# Generated files
-scrape_titles.py.bak
-scrape_titles.py~
+# Compressed Julia archive
+*.tar.gz
+
+# Generated matrix file (appears to be output)
+matrix_ops_*.jl
+
+# Python bytecode (if any Python scripts are part of the project)
+*.pyc
+__pycache__/
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.temp
-*~
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache directories
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+build/
+dist/
+target/
+.gradle/
+
+# Node.js dependencies (if any)
+node_modules/
+
+# Julia artifacts and packages
+*.ji
+*.jl.bak
+*.jl.old
+Manifest.toml
+*.lock
+
+# Temporary files
+*.tmp
+*~
 ```
