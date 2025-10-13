@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes, as only a source code file (HelloScala.scala) was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.beam
+*.ez
+*.o
+*.obj
+
+# Dependencies
+deps/
+_build/
+ebin/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
