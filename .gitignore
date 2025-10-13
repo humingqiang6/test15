@@ -1,5 +1,1 @@
-```
-# SQL query files - assuming this is a data/project file that should be versioned
-# No ignores needed for this change list
-
-```
+(index.js is a source file, so no .gitignore rules needed)
