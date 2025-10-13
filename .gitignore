@@ -1,29 +1,3 @@
-```zig
-# Zig build artifacts
-zig-cache/
-zig-out/
-*.zig.zon
-*.zig-cache
+(current_time.ps1 is a PowerShell script file, which is a source code file, so it should not be added to .gitignore)
 
-# Dependencies
-deps/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-```
+(empty - output nothing)
