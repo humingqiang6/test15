@@ -1,1 +1,24 @@
-Nothing should be ignored since only a Python source file (mysql_query.py) was added, which is a source code file that should be tracked in version control.
+```
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.java
+*.thrift-go
+*.thrift-php
+*.thrift-perl
+*.thrift-erl
+*.thrift-csharp
+*.thrift-ocaml
+*.thrift-d
+*.thrift-st
+*.thrift-xsd
+*.thrift-xsd-config
+*.thrift-xsd-template
+*.thrift-xsd-xsd
+*.thrift-xsd-xsd-config
+*.thrift-xsd-xsd-template
+```
