@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes, as only a source code file (HelloScala.scala) was added without any build artifacts, dependencies, or temporary files.
+```gitignore
+# Image files (if they are generated/computed)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webm
+```
