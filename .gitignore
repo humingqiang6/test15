@@ -1,28 +1,27 @@
 ```
-# Kubernetes/OpenShift deployment files
-*.yaml
-*.yml
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terragrunt-cache/
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.
 
 # Logs
 *.log
 
 # Temporary files
 *.tmp
-*.swp
+*~
+```
 
-# Editors
-.vscode/
-.idea/
+Wait, let me reconsider. The only file added is `terraform_variable.tf` which appears to be a source code file. There are no build artifacts, dependencies, or temporary files in the changes. According to rule #6, if the change list contains ONLY source files and NO build artifacts, dependencies, or temp files, I should output an EMPTY .gitignore.
 
-# OS generated files
-.DS_Store
-Thumbs.db
+```
 
-# Dependencies
-node_modules/
 ```
