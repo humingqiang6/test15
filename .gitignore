@@ -1,20 +1,9 @@
 ```
-# Configuration files
-*.yml
-*.yaml
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# Gradle
+.gradle/
+build/
+.libs/
+.libs-native/
 
 # Dependencies
 node_modules/
@@ -23,22 +12,26 @@ venv/
 __pycache__/
 *.egg-info/
 dist/
-build/
 target/
-.gradle/
 
-# Compiled files
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
-# System files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
 .DS_Store
 Thumbs.db
 
@@ -47,7 +40,18 @@ coverage/
 htmlcov/
 .coverage
 
-# Compressed files
+# Compiled files
+*.class
+*.pyc
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Archives
 *.zip
 *.gz
 *.tar
@@ -66,8 +70,4 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
