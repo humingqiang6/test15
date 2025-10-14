@@ -1,1 +1,11 @@
-(fsxtfv67g4.py and selenium_test.py are source code files, so no ignores needed)
+```
+# Dependencies
+node_modules/
+
+# Package manager
+package-lock.json
+
+# Generated files
+*.js
+*.mjs
+```
