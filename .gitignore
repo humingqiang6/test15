@@ -1,1 +1,34 @@
-Nothing should be ignored based on the provided file changes, as only a TypeScript source file (`user_interface_28374.ts`) was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+*.plo
+
+# Dependencies
+cpanfile/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Perl-specific
+blib/
+Makefile.old
+pm_to_blib/
+*.bak
+*~
+```
