@@ -1,42 +1,112 @@
 ```
-# OCaml build artifacts
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.cmxs
-*.o
-*.a
-*.so
-*.exe
+# Docker related
+Dockerfile.*
 
-# Dune build directory
-_build/
-_dbuild/
-
-# OPAM local switch
-.opam/
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*~
 .DS_Store
 Thumbs.db
 
 # Logs
 *.log
 
-# Coverage
-_coverage/
-```
+# Environment files
+.env
+.env.local
+.env.*
 
-Wait, let me reconsider. The only file added is `factorial.ml` which is a source file. No build artifacts, dependencies, or temporary files are listed in the changes. According to rule 6, if the change list contains only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 
-```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/modules/
+*.sublime-workspace
 
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnp.*
+.pnp.js
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+dist/
+build/
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+# Dependencies and cache
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
+.packages
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
