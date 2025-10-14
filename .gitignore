@@ -1,16 +1,1 @@
-```
-# Compiled and build artifacts
-*.jl~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-```
+Nothing should be ignored in this case, as the added file 'format_excel_macro.bas' is a source code file that should be tracked in version control. The file appears to be a VBA macro file which is legitimate source code, not a build artifact or temporary file.
