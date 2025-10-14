@@ -1,4 +1,43 @@
 ```
-# GraphQL schema files
-schema.graphql
+# Ruby specific
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Dependencies
+vendor/bundle/
+node_modules/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swo
+*.swp
+
+# Build artifacts
+build/
+dist/
+target/
 ```
