@@ -1,1 +1,3 @@
-Nothing should be ignored in this case, as the added file 'test_4u87p8fd.py' is a source code file that should be tracked in version control. The file name suggests it might be a test file, but it's still a Python source file that should be committed unless it contains sensitive information (which is not indicated here).
+```
+tmp/
+```
