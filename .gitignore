@@ -1,1 +1,14 @@
-kf2wot4vk2.py
+```
+# Lua temporary files
+*.lua~
+
+# Backup files
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
