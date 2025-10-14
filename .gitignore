@@ -2,22 +2,38 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.o
+*.obj
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.annot
 
 # Dependencies
-.venv/
-venv/
+.opam/
+.dune/
+_build/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
+
+# OCaml specific
+*.native
+*.byte
+dune-project
+dune-workspace
+```
+
+Wait, I need to reconsider this. The file `is_even_abc123.ml` is a source code file (OCaml), not a build artifact or dependency. Since only a source code file was added and no build artifacts, dependencies, or temporary files are present in the changes, the .gitignore should remain empty.
+
+```
+
 ```
