@@ -1,24 +1,27 @@
-```
+```python
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.ali
+*.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
@@ -26,13 +29,21 @@ __pycache__/
 *.swp
 *.swo
 
-# Build directories
-build/
-dist/
-target/
-bin/
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Python cache
+*.pyc
+__pycache__/
+.Python
+*.pyo
+*.pyd
+
+# Distribution
+dist/
+build/
+*.egg
+*.whl
 ```
