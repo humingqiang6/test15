@@ -1,29 +1,26 @@
 ```
-# Thrift generated files
-*.thrift.goc
-*.thrift.go
-*.thrift.py
-*.thrift.js
-*.thrift.java
-*.thrift.rb
-*.thrift.php
-*.thrift.perl
-*.thrift.cocoa
-*.thrift.csharp
-*.thrift.cpp
-*.thrift.d
-*.thrift.dart
-*.thrift.delphi
-*.thrift.erl
-*.thrift.haxe
-*.thrift.js
-*.thrift.lua
-*.thrift.ocaml
-*.thrift.perl
-*.thrift.php
-*.thrift.py
-*.thrift.rb
-*.thrift.st
-*.thrift.swift
-*.thrift.xml
+# Compiled and build artifacts
+*.beam
+*.app
+*.appup
+*.rel
+
+# Dependencies
+deps/
+_build/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
