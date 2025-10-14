@@ -1,4 +1,4 @@
-(postgres_connect_12345.py is a source file, so no ignores needed)
+(myproject/myview.py is a source file, so no .gitignore rules needed)
 
 ```python
 
