@@ -1,1 +1,1 @@
-Nothing to output - the change list contains only a source file (.vue) and no build artifacts, dependencies, or temp files that need to be ignored.
+Nothing should be ignored since the added file '0fc6c661.f90' is a source code file (.f90 extension indicates Fortran source code), and there are no build artifacts, dependencies, or temporary files in the changes.
