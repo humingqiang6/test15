@@ -1,46 +1,44 @@
 ```
-# Build artifacts and generated files
-*.json
-*.js
+# Assembly build artifacts
+*.o
+*.obj
+*.out
 
-# Environment and temporary files
-.env
-.env.local
-*.tmp
-*.log
-
-# Dependencies and build directories
-node_modules/
-dist/
+# Common build directories
 build/
-target/
+dist/
+
+# Dependencies
+node_modules/
 .venv/
 venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
-# Editor files
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+.env
+.env.local
+*.env.*
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
+# Logs
+*.log
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Compression files
+# Compressed files
 *.zip
 *.gz
 *.tar
