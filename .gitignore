@@ -1,78 +1,26 @@
 ```
-# Docker related
-Dockerfile.*
-
-# Temporary and backup files
-*.tmp
-*.bak
-*.backup
-*~
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
 # Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editor/IDE files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/modules/
-*.sublime-workspace
+# System files
+.DS_Store
+Thumbs.db
 
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-lerna-debug.log*
-.pnp.*
-.pnp.js
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-dist/
-build/
-target/
-*.class
-*.jar
-*.war
-*.ear
+# Compressed files
 *.zip
-*.tar
 *.gz
+*.tar
 *.tgz
 *.bz2
 *.xz
@@ -88,25 +36,8 @@ target/
 *.Z
 *.lz
 *.lzo
-
-# Dependencies and cache
-.mypy_cache/
-.pytest_cache/
-.gradle/
-.cargo/
-.packages
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
