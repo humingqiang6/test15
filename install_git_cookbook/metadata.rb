@@ -1,0 +1,6 @@
+name 'install_git_cookbook'
+maintainer 'Your Name'
+maintainer_email 'your.email@example.com'
+license 'All Rights Reserved'
+description 'Installs/Configures install_git_cookbook'
+version '0.1.0'
