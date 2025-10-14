@@ -1,7 +1,8 @@
 ```
-# Generated from file changes
-# Thrift generated files
-*.thrift.g.py
-*.thrift.py
-gen-*/
+# Configuration and deployment files
+*.yaml
+*.yml
+
+# Kubernetes related
+k8s_*.yaml
 ```
