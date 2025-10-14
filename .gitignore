@@ -1,21 +1,24 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Dependencies
+ebin/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Configuration backup
-*.ini.bak
-*.ini~
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*~
+# Editors
+.vscode/
+.idea/
 ```
-
-Wait, let me reconsider. The only file added is `db_config.ini`, which appears to be a configuration file that should likely be tracked in version control, not ignored. Since there are no build artifacts, dependency directories, or temporary files in the changes, and the configuration file should be tracked, the output should be empty.
-
-(empty — output nothing)
