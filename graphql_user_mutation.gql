@@ -1,0 +1,8 @@
+# GraphQL mutation to create a user
+mutation CreateUser($input: UserInput!) {
+  createUser(input: $input) {
+    id
+    name
+    email
+  }
+}
