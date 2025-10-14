@@ -1,1 +1,32 @@
-Nothing should be ignored based on the provided file changes. The added file `login-form-7b3a1f.vue` is a source code file that should be tracked in version control.
+```matlab
+# Compiled MATLAB files
+*.mex*
+*.mat
+*.fig
+*.p
+
+# Dependencies
+libs/
++packages/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```
+
+Wait, let me reconsider. The only file added is `sine_wave_plot.m` which appears to be a source code file (MATLAB). There are no build artifacts, dependency directories, or temporary files in the changes. Following rule #6, if the changes contain only source files and no build artifacts, dependencies, or temp files, the output should be empty.
+
+```matlab
+
+```
