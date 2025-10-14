@@ -1,1 +1,13 @@
-(my_django_view_336cd764.py is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Tests
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
+```
