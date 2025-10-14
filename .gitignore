@@ -1,1 +1,42 @@
-Nothing to output - the added file 'create_table.py' is a source code file and should not be ignored.
+```
+# Unity specific ignores
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.unitypackage
+*.user
+*.sln
+*.csproj
+*.pidb
+*.userprefs
+*.unityproj
+*.cache
+*.meta
+
+# Compiled files
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.boj
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+```
