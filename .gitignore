@@ -1,28 +1,23 @@
 ```
-# Ruby build artifacts and dependencies
-*.gem
-*.rbc
-.bundle/
-Gemfile.lock
+# Compiled and build artifacts
+*.class
+*.groovy.class
 
-# Temp files
+# Dependencies
+.gradle/
+build/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# OS files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
