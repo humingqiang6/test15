@@ -1,5 +1,1 @@
-(HttpTriggerFunction_5a3f1b8e.cs is a source code file, so no .gitignore rules needed)
-
-```text
-
-```
+Nothing should be ignored based on the provided file changes. The added file 'user_mutation.graphql' is a source code file that should be tracked in version control.
