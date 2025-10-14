@@ -21,21 +21,15 @@ venv/
 .vscode/
 .idea/
 
-# Coverage reports
+# Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
 # Python specific
-*.pyc
 *.pyo
 *.pyd
 .Python
 *.so
 *.egg-info/
-.eggs/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
