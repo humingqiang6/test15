@@ -1,17 +1,19 @@
 ```
-# PowerShell/CSV output files
-*.csv
+# Compiled Scala files
+*.class
 
-# Temporary and output files
-*.tmp
-*.temp
+# Dependencies
+target/
+
+# Logs and temp files
 *.log
+*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
