@@ -1,23 +1,9 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Database files
+*.db
+*.sqlite
+*.sqlite3
 
-# Configuration backup/temp files
-*.ini.bak
-*.ini~
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# SQL query files (if they are auto-generated)
+*.sql
 ```
