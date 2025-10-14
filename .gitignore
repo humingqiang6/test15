@@ -1,1 +1,26 @@
-(graphql_user_mutation.gql is a source file, so nothing should be ignored)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.out
+
+# Dependencies
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
