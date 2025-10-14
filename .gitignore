@@ -1,29 +1,27 @@
 ```
 # Compiled and build artifacts
-*.mex*
 *.o
 *.obj
-*.dll
-*.so
-*.a
-*.lib
-*.exe
 *.out
 
 # Dependencies
-matlab/+*
-matlab/private/
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 ```
