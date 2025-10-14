@@ -1,9 +1,23 @@
 ```
-# Database files
-*.db
-*.sqlite
-*.sqlite3
+# Compiled and build artifacts
+*.js.map
+*.min.js
+*.bundle.js
 
-# SQL query files (if they are auto-generated)
-*.sql
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
