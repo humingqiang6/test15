@@ -1,29 +1,55 @@
 ```
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-*.rds
-*.RData
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# Images (not ignoring since they appear to be output files)
-# scatter_plot_2487.png - keeping as it may be a generated plot
+# Dependencies
+.venv/
+venv/
 
-# Environment files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
-# Temporary files
-*.tmp
-*~
-```
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-Wait, let me reconsider. The PNG file appears to be a generated output file, but based on rule #8, I should not ignore image files. The R file is source code. There are no build artifacts, dependency directories, or temp files in the changes that need to be ignored.
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
 
-```
+# MyPy
+.mypy_cache/
 
+# Pytest
+.pytest_cache/
+
+# Distribution
+dist/
+build/
+*.egg
+*.whl
+
+# System files
+.DS_Store
+Thumbs.db
 ```
