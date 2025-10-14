@@ -1,38 +1,22 @@
 ```
-# Compiled and build artifacts
-*.dll
-*.exe
-*.obj
-*.o
-*.so
-*.a
-*.class
-*.pyc
-__pycache__/
+# Shell script artifacts
+*.sh.swp
+*.sh~
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Build directories
-dist/
-build/
-target/
 ```
