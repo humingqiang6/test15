@@ -1,52 +1,9 @@
 ```
-# Compiled files
-*.class
+# Configuration and deployment files
+*.yaml
+*.yml
 
-# Dependencies
-lib/
-libs/
-jars/
-target/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Archives
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Kubernetes/Deployment artifacts
+*.yaml
+*.yml
 ```
