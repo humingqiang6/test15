@@ -1,22 +1,28 @@
 ```
-# Build artifacts
-*.dll
-*.exe
-*.pdb
-*.unity3d
-*.log
+# Compiled files
+*.ex
+*.exs
 
 # Dependencies
-Packages/
-ProjectSettings/
+deps/
+_build/
 
-# Temp files
-[Tt]emp/
-[Tt]emp*/**/*
+# Environment
+.env
+.env.local
+*.env.*
 
-# Unity specific
-Library/
-obj/
-UserSettings/
-Build/
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
