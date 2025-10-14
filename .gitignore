@@ -3,19 +3,23 @@
 *.class
 *.o
 *.obj
-*.out
-*.jar
-*.war
-*.ear
-*.so
-*.dll
 *.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+node_modules/
+dist/
+build/
 target/
-.libs/
-.coursier/
-metals.sbt/
+.gradle/
 
 # Logs and temp files
 *.log
@@ -23,12 +27,14 @@ metals.sbt/
 *.swp
 *.swo
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-*.iml
-*.iws
-*.ipr
 
 # System files
 .DS_Store
@@ -39,8 +45,27 @@ coverage/
 htmlcov/
 .coverage
 
-# Scala specific
-*.tasty
-*.scala_dependencies
-.bsp/
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
