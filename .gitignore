@@ -1,27 +1,23 @@
 ```
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-.terragrunt-cache/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
-# Temporary files
-*.tmp
-*~
-```
-
-Wait, let me reconsider. The only file added is `terraform_variable.tf` which appears to be a source code file. There are no build artifacts, dependencies, or temporary files in the changes. According to rule #6, if the change list contains ONLY source files and NO build artifacts, dependencies, or temp files, I should output an EMPTY .gitignore.
-
-```
-
+# System files
+.DS_Store
+Thumbs.db
 ```
