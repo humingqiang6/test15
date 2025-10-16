@@ -1,1 +1,27 @@
-Nothing to output - the change list contains only a source file (.sol) which should not be ignored.
+```
+# Compiled and build artifacts
+*.pl~
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
