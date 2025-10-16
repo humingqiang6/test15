@@ -1,25 +1,3 @@
-```
-# PHP-specific ignores
-*.php~
-*.php.bak
-*.log
-*.tmp
+(de8b7d6371db23ca.rb is a source code file, so no .gitignore content needed)
 
-# Dependencies
-vendor/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-```
+(empty)
