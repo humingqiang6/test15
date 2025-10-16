@@ -1,29 +1,57 @@
-```
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.lock.hcl
+```powershell
+# PowerShell modules and profiles
+Modules/
+Profile.ps1
 
-# Environment
-.env
-.env.local
-.env.
+# Shell script artifacts
+*.sh.swp
+*.sh~
+*.tmp
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
-*~
+# Environment files
+.env
+.env.local
+*.env.*
 
-# OS generated files
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
 .DS_Store
 Thumbs.db
 
-# Editor/IDE
-.vscode/
-.idea/
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.o
+*.obj
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.gradle/
+julia-*/
+zig*/
 ```
