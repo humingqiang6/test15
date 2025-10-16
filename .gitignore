@@ -1,4 +1,4 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+# API response files
+api_response_*.json
 ```
