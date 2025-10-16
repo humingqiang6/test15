@@ -1,24 +1,9 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-
-# Dependencies
-ebin/
-deps/
-
-# Logs and temp files
-*.log
+# Temporary files and reports
 *.tmp
-*.swp
+*.log
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Auto-generated files
+memory_check_*.sh
+memory_report_*.txt
 ```
