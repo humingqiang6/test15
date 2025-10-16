@@ -1,7 +1,1 @@
-```
-# Compiled MATLAB files
-*.mex*
-*.mat
-*.fig
-*.p
-```
+Nothing should be ignored since only a Perl source file (.pl) was added, which is a source code file.
