@@ -1,4 +1,12 @@
 ```
-# CI/CD
-.github/workflows/
+# Compiled and build artifacts
+*.css.map
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
 ```
