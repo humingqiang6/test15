@@ -1,37 +1,25 @@
 ```
 # Compiled and build artifacts
 *.class
-*.jar
-*.war
-*.scala~
-*.sc~
+*.o
+*.obj
 
 # Dependencies
-lib_managed/
-project/
 target/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+build/
+dist/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System
-.DS_Store
-Thumbs.db
 ```
