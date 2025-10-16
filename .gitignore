@@ -1,55 +1,52 @@
 ```
-# Verilog/VHDL build artifacts
-*.vcd
-*.fst
-*.ghw
-*.vvp
-*.bin
-*.hex
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
-# Simulation and synthesis outputs
-sim/
-sim_build/
-work/
-*.log
-*.pb
-*.jou
-*.str
-*.drc
-*.rpt
-*.twr
-*.pcf
-*.xdc
-*.bit
-*.mcs
-*.svf
-
-# Temporary files
-*.tmp
-*.bak
-*.~
-*~
-.DS_Store
-Thumbs.db
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment files
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
-# Coverage and test results
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
-*.gcda
-*.gcno
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
