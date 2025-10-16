@@ -1,32 +1,35 @@
-```matlab
-# Compiled MATLAB files
-*.mex*
-*.mat
-*.fig
-*.p
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
 
 # Dependencies
-libs/
-+packages/
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
 *.tmp
-*.temp
+*.swp
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System
-.DS_Store
-Thumbs.db
-```
+# Environment
+.env
+.env.local
+*.env.*
 
-Wait, let me reconsider. The only file added is `sine_wave_plot.m` which appears to be a source code file (MATLAB). There are no build artifacts, dependency directories, or temporary files in the changes. Following rule #6, if the changes contain only source files and no build artifacts, dependencies, or temp files, the output should be empty.
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-```matlab
-
+# Build directories
+build/
+dist/
+target/
 ```
