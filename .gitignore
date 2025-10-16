@@ -1,1 +1,12 @@
-Nothing to output - the change list contains only a source code file (.groovy) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Compiled files
+*.r
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+```
