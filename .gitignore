@@ -1,1 +1,42 @@
-Nothing should be ignored based on the provided file changes. The added file `check_disk_usage.sh` is a shell script source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# VBA specific
+*.vba~
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.eggs/
+*.egg-info/
+.egg-info/
+dist/
+build/
+*.so
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+```
