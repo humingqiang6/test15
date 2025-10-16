@@ -1,12 +1,19 @@
 ```
-# Elixir specific ignores
-*.beam
-*.ez
-ebin/
-_build/
-deps/
-cover/
-.erlang.cookie
-.rebar3/
-.rebar/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Executables
+max_finder
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Output files
+*.txt
+!*.txt
+output_*.txt
 ```
