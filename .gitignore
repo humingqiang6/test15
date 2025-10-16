@@ -1,24 +1,40 @@
 ```
-# Environment files
+# SQL query files (if they are auto-generated)
+*.sql
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Kubernetes config (if generated/templated)
-*.yaml.swp
-*.yml.swp
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# Logs
-*.log
+# Dependencies (if any)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
 
-# OS files
+# OS generated files
 .DS_Store
 Thumbs.db
 
@@ -27,41 +43,12 @@ coverage/
 htmlcov/
 .coverage
 
-# Python
-__pycache__/
+# Python specific
 *.pyc
 *.pyo
 *.pyd
 .Python
 *.so
-
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV
-
-# Dependency directories
-node_modules/
-julia-*/
-zig*/
-target/
-.gradle/
-
-# Build artifacts
-dist/
-build/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
 
 # Compressed files
 *.zip
