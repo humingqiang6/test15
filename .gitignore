@@ -1,7 +1,10 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-sort_array_2468
+# VBA files
+*.vba
+
+# Backup and temporary VBA files
+*.bak
+*.tmp
+*.~*
+*~
 ```
