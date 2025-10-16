@@ -1,43 +1,37 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Django specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-*.db
-*.log
-
-# Environment
-.venv/
-venv/
-env/
+# Compiled files
+*.class
 
 # Dependencies
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-htmlcov/
+lib/
+libs/
+jars/
 
-# IDE
+# Build directories
+build/
+target/
+dist/
+
+# IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
-.DS_Store
-Thumbs.db
-
 # Logs
 *.log
 
-# Local config
+# Environment
 .env
 .env.local
 *.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
