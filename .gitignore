@@ -1,18 +1,49 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+#Julia
+julia-*/
+*.ji
+*.so
 
-# Dependencies
-zig*/
+#Compressed files
+*.tar.gz
+*.gz
 
-# Logs and temp files
-*.log
+#Temp files
 *.tmp
 *.swp
+*.swo
 
-# Editors
+#Logs
+*.log
+
+#Editor/IDE
 .vscode/
 .idea/
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Environment
+.env
+.env.local
+*.env.*
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+build/
+dist/
+
+#Coverage
+coverage/
+htmlcov/
+.coverage
+
 ```
