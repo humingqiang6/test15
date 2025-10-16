@@ -1,1 +1,18 @@
-(filter_script.py is a source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled files
+*.cr
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
