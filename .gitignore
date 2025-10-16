@@ -1,49 +1,5 @@
-```
-#Julia
-julia-*/
-*.ji
-*.so
+(focus-input-directive.vue is a source file, so no ignores needed)
 
-#Compressed files
-*.tar.gz
-*.gz
-
-#Temp files
-*.tmp
-*.swp
-*.swo
-
-#Logs
-*.log
-
-#Editor/IDE
-.vscode/
-.idea/
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Environment
-.env
-.env.local
-*.env.*
-
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-build/
-dist/
-
-#Coverage
-coverage/
-htmlcov/
-.coverage
+```vue
 
 ```
