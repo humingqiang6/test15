@@ -1,3 +1,28 @@
-(lambda_function_8a3b1e9f.py is just a regular Python source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# Ansible artifacts
+*.retry
+*.log
 
-(empty — output nothing)
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Backup and swap files
+*~
+*.bak
+*.backup
+```
