@@ -1,25 +1,31 @@
 ```
-# PHP-specific ignores
-*.php~
-*.php.bak
+# Verilog/VHDL build artifacts
+*.vcd
+*.fst
+*.vvp
+*.hex
+*.bin
+*.obj
+*.exe
+*.out
+*.log
+
+# Simulation and synthesis temp files
+*.pb
+*.sdf
+*.sdo
+*.vstf
+*.wlf
+*.dsn
 *.log
 *.tmp
 
-# Dependencies
-vendor/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Common temp files
+*.tmp
+*.bak
+*.~
+*~
 ```
+Wait, let me reconsider this. The only file added is `d_flipflop_tb_1702350420123456789.v` which appears to be a Verilog source file (not a build artifact). Since this is just a source code file, no .gitignore rules are needed.
+
+(empty)
