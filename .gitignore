@@ -1,15 +1,9 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-
-# Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
+# PowerShell related
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
 
 # Logs and temp files
 *.log
@@ -24,9 +18,4 @@ __pycache__/
 .env
 .env.local
 *.env.*
-
-# Build directories
-build/
-dist/
-target/
 ```
