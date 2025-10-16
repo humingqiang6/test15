@@ -1,54 +1,47 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Kotlin compiler distribution
+kotlin-compiler-*.zip
+kotlin-native-prebuilt-*.zip
+kotlinc/
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv*/
-pyvenv.cfg
+# Compressed files
+*.zip
+*.sha256
 
-# Logs and temp files
+# Build artifacts
+*.jar
+*.klib
+
+# Logs
 *.log
+
+# Temp files
 *.tmp
 *.swp
-*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
+# OS specific
 .DS_Store
 Thumbs.db
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
-
-# Distribution artifacts
-dist/
+# Gradle (if present)
+.gradle/
 build/
-*.egg-info/
+
+# Kotlin specific
+*.kotlin_metadata
+*.kotlin_built
 ```
