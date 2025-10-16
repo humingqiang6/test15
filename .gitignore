@@ -1,4 +1,7 @@
 ```
-# Compiled files
-*.cr
+# Compiled MATLAB files
+*.mex*
+*.mat
+*.fig
+*.p
 ```
