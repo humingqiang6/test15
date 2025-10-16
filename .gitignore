@@ -1,1 +1,31 @@
-Nothing to output - the added file 'test_google.py' is a source code file and should not be ignored.
+```
+# Compiled files
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*~
+```
+
+Wait, let me reconsider. The only file added is `rhpkhyew.java`, which is a source code file. There are no build artifacts, dependency directories, or temporary files in the changes list that would require ignoring.
+
+(empty — output nothing)
