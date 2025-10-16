@@ -1,23 +1,12 @@
 ```
 #Temp files
 *.tmp
-tmp*.py
+*.swp
+*.swo
 
-#Compiled files
-*.pyc
-__pycache__/
-
-#Environment
-.env
-.env.local
-*.env.*
+#PowerShell temp files
+tmp*.ps1
 
 #Logs
 *.log
-
-#Editors
-.vscode/
-.idea/
-*.swp
-*.swo
 ```
