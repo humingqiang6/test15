@@ -1,27 +1,20 @@
-```python
+```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
+*.beam
+*.app
+*.appup
+*.rel
+ebin/
+_build/
 
 # Dependencies
-.venv/
-venv/
-env/
-*.egg-info/
+deps/
+_rebar/
+.rebar3/
 
 # Logs and temp files
 *.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
+erl_crash.dump
 
 # Editors
 .vscode/
@@ -29,21 +22,8 @@ env/
 *.swp
 *.swo
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-*.pyc
-__pycache__/
-.Python
-*.pyo
-*.pyd
-
-# Distribution
-dist/
-build/
-*.egg
-*.whl
+# Environment
+.env
+.env.local
+.env.*
 ```
