@@ -1,34 +1,44 @@
 ```
-# SQL query files - assuming this might generate temporary/query files
-*.sql
-
-# If this is part of a larger project that might have build artifacts
-*.log
-*.tmp
-*.swp
-
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
 
-# Dependencies (if any)
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+# Logs
+*.log
 
-# Editor files
-.vscode/
-.idea/
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
-# OS files
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
 # Coverage
 coverage/
