@@ -1,23 +1,16 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.a
-*.so
-*.dylib
-*.dll
-
-# Dependencies
-build/
-dist/
-*.egg-info/
+*.php~
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
