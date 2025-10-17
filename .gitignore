@@ -8,10 +8,6 @@ __pycache__/
 # Dependencies
 .venv/
 venv/
-node_modules/
-dist/
-build/
-*.egg-info/
 
 # Logs and temp files
 *.log
@@ -21,28 +17,22 @@ build/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Coverage reports
+# Coverage
 .coverage
-htmlcov/
 coverage/
+htmlcov/
 
-# Python specific
-*.py[cod]
-*$py.class
-*.so
-.Python
+# Distribution / packaging
+dist/
+build/
 *.egg-info/
-.eggs/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# System files
-.DS_Store
-Thumbs.db
+.Python
+.pytest_cache/
+.mypy_cache/
 ```
