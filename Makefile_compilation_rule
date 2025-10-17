@@ -1,0 +1,28 @@
+# Makefile для компиляции программы на C
+
+# Имя исполняемого файла
+TARGET = program
+
+# Исходный файл
+SOURCE = main.c
+
+# Компилятор
+CC = gcc
+
+# Флаги компиляции
+CFLAGS = -Wall -Wextra -std=c99
+
+# Правило для компиляции
+$(TARGET): $(SOURCE)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SOURCE)
+
+# Правило для очистки
+clean:
+	rm -f $(TARGET)
+
+# Помощь
+help:
+	@echo "Цели:"
+	@echo "  make $(TARGET) - компилирует программу"
+	@echo "  make clean - удаляет скомпилированный файл"
+	@echo "  make help - показывает это сообщение"
