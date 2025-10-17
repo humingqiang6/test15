@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The added file `script_4711.pl` is a Perl source code file, which should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Shell script artifacts
+*.sh.swp
+*.sh.swo
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
