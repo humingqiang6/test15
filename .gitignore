@@ -1,1 +1,7 @@
-(empty)
+```
+# SQL query files (if they contain sensitive data or are auto-generated)
+*.sql
+
+# If the SQL file contains sensitive data like passwords or keys
+insert_users_query_*.sql
+```
