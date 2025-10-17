@@ -1,60 +1,7 @@
 ```
-# Dependencies
-node_modules/
+# GraphQL files
+*.graphql
 
-# Build outputs
-dist/
-build/
-coverage/
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-.env.local
-.env.
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Temp files
-*.tmp
-
-# Testing
-.mypy_cache/
-.pytest_cache/
-coverage/
-
-# Other common ignores
-htmlcov/
-.coverage
+# If this is a generated file, ignore it
+39c1c8b3e5bfd1f2.graphql
 ```
