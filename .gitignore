@@ -3,14 +3,11 @@
 *.o
 *.obj
 *.hi
-*.chi
-*.chs
 
 # Dependencies
-.cabal-sandbox/
-dist/
-dist-newstyle/
 .stack-work/
+dist/
+cabal-dist/
 
 # Logs and temp files
 *.log
