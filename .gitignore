@@ -1,1 +1,6 @@
-(empty)
+```
+# Swap result files
+swap_result_*.txt
+swap_result_*.dat
+swap_template
+```
