@@ -1,1 +1,37 @@
-Nothing should be ignored in this case, as the added file 'person_7f3b1a.rb' is a source code file (.rb extension) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Build system
+Makefile
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+build/
+dist/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
