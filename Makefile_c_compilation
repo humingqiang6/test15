@@ -1,0 +1,36 @@
+# Makefile for compiling a C program
+
+# Compiler
+CC = gcc
+
+# Compiler flags
+CFLAGS = -Wall -Wextra -g
+
+# Source file (you can change this to your C file)
+SOURCE = main.c
+
+# Object file
+OBJECT = main.o
+
+# Executable name
+TARGET = program
+
+# Default target
+all: $(TARGET)
+
+# Rule to build the executable
+$(TARGET): $(OBJECT)
+	$(CC) $(OBJECT) -o $(TARGET)
+
+# Rule to compile source to object file
+$(OBJECT): $(SOURCE)
+	$(CC) $(CFLAGS) -c $(SOURCE) -o $(OBJECT)
+
+# Clean build artifacts
+clean:
+	rm -f $(OBJECT) $(TARGET)
+
+# Rebuild
+rebuild: clean all
+
+.PHONY: all clean rebuild
