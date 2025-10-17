@@ -1,28 +1,35 @@
 ```
-# Kubernetes/OpenShift deployment files
-*.yaml
-*.yml
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Logs
+*.log
 
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
 # Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Editors
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Editor/IDE files
 .vscode/
 .idea/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-
-# Dependencies
-node_modules/
 ```
