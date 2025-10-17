@@ -1,1 +1,21 @@
-Nothing should be ignored based on the provided file changes. The added file 'MyPlayerController.cpp' is a source code file that should be tracked in version control.
+```
+# Temporary shell scripts
+*.sh~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
