@@ -1,40 +1,52 @@
 ```
-# Build artifacts and generated files
-*.html
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Temp files
-*.tmp
-*.temp
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependency directories
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.dll
-*.exe
-*.out
-
-# Distribution and build directories
-dist/
-build/
-target/
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Django specific
+*.mo
+*.pot
+*.log
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
 ```
