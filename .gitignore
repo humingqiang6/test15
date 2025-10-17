@@ -1,12 +1,1 @@
-```
-# Compiled and build artifacts
-*.css.map
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
-```
+(binary_classifier_model_2357.py)
