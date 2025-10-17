@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The added file `get_processes.ps1` is a PowerShell script file, which is source code and should not be ignored.
+Nothing should be ignored in this case, as the added file is a source code file (.html) and there are no build artifacts, dependencies, or temporary files in the changes.
