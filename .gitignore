@@ -1,1 +1,13 @@
-Nothing should be ignored in this case, as only a source file (`form.html`) was added without any build artifacts, dependencies, or temporary files.
+```bash
+# Temporary shell scripts
+*.sh~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```
