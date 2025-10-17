@@ -1,12 +1,6 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+# PowerShell session files
+*.ps1
 
 # Logs and temp files
 *.log
@@ -22,13 +16,7 @@ node_modules/
 .vscode/
 .idea/
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
+# System files
+.DS_Store
+Thumbs.db
 ```
