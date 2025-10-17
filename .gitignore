@@ -4,23 +4,11 @@
 *.obj
 *.out
 
-# Dependencies
-vendor/
-*.mod
-*.sum
+# Assembly related
+*.asm
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
-
 ```
