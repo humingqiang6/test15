@@ -1,9 +1,62 @@
 ```
-# Database files
-*.db
-*.sqlite
-*.sqlite3
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 
-# SQL query files (if they are auto-generated)
-*.sql
+# Dependencies
+*.jar
+*.war
+*.ear
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Gradle
+.gradle/
+build/
+target/
+
+# Maven
+target/
+
+# Python (if present)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+*.git
+.DS_Store
+Thumbs.db
 ```
