@@ -1,32 +1,7 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# Executable files
+max_finder
 
-# Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Build directories
-build/
-dist/
-target/
+# Output files
+*.txt
 ```
