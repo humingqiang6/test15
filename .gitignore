@@ -1,3 +1,33 @@
-(config_5a3f2b.toml is a config file, so it should not be ignored)
+```
+# Compiled files
+*.nimble
+*.nims
+*.so
+*.o
+*.obj
 
-(empty — output nothing)
+# Dependencies and build artifacts
+.nimble/
+nimcache/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
