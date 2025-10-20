@@ -1,4 +1,1 @@
-```
-# SQL query outputs
-sql_outputs/
-```
+Nothing should be ignored based on the provided file changes. The added files (MoverScript.cs, random_name.txt, zLuPXXbEHL.cs) are source code and text files that should be tracked in version control.
