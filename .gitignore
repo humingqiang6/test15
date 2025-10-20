@@ -1,40 +1,11 @@
 ```
-# Build artifacts and generated files
-*.html
-
 # Temp files
 *.tmp
 *.temp
+*~
 
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependency directories
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.dll
-*.exe
-*.out
-
-# Distribution and build directories
-dist/
-build/
-target/
-.DS_Store
-Thumbs.db
+# Nim specific
+*.nim.cfg
+nimcache/
+nimdbg/
 ```
