@@ -1,39 +1,24 @@
 ```
-# Compiled Scala files
-*.class
-
-# Dependencies
-target/
-
-# Editors
-.idea/
-.vscode/
-
-# Logs and temp files
-*.log
+# Temporary PHP files
+*.php~
+*.php.bak
 *.tmp
-*.swp
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Logs
+*.log
 
-# Node
-node_modules/
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Build directories
-build/
-dist/
+# Backup files
+*~
+*.bak
 ```
