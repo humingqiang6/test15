@@ -1,13 +1,13 @@
 ```
-# Prolog related
-*.pl~
-*.plt
-*.qlf
-
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
+*.mod
+*.exe
+
+# Dependencies
+build/
+dist/
 
 # Logs and temp files
 *.log
@@ -17,20 +17,9 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
 ```
