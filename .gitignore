@@ -1,6 +1,31 @@
 ```
-# Swap result files
-swap_result_*.txt
-swap_result_*.dat
-swap_template
+# Configuration files
+*.yml
+*.yaml
+
+# Serverless framework
+.serverless/
+.serverless_plugins/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
