@@ -1,7 +1,27 @@
 ```
-# Executables
-find_max
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Temporary result files
-*.txt
+# Dependencies
+target/
+**/target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Rust-specific
+Cargo.lock
+**/Cargo.lock
 ```
